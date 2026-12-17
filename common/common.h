@@ -31,7 +31,7 @@ element_type(std::string_view str)
         return ElementType::TRI3;
     else if (str == "QUAD" || str == "QUAD4")
         return ElementType::QUAD4;
-    else if (str == "TETRA" || str == "TET4")
+    else if (str == "TETRA" || str == "TET4" || str == "TETRA4")
         return ElementType::TET4;
     else if (str == "HEX" || str == "HEX8")
         return ElementType::HEX8;
